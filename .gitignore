@@ -1,0 +1,16 @@
+# Data and outputs are not tracked (see README, "Data")
+data/
+results/
+logs/
+Aim_1/
+Aim_2_v2/
+Manuscript_Aims_2_3/
+*.bin
+*.rds
+*.RData
+*.csv.gz
+*.parquet
+__pycache__/
+.Rhistory
+.DS_Store
+Rplots.pdf

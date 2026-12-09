@@ -1,0 +1,12 @@
+# Python environment used for clock training (versions as run for the manuscript)
+name: multi-ancestry-methylation-clocks
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9.20
+  - numpy=2.0.2
+  - pandas=2.2.3
+  - scipy=1.13.1
+  - pip
+  - pip:
+      - glmnet==2.2.1   # python-glmnet (Fortran glmnet wrapper)
